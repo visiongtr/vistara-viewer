@@ -3,6 +3,10 @@
 Vistara is a tiny cross-platform image viewer written in C++/Qt.
 It’s designed to behave more like the classic Linux viewers (xviewer, etc.)
 and less like the heavy, animated, “please sign into the cloud” viewers on Windows.
+## Download
+
+- **Windows (x64)**: [Latest release](https://github.com/visiongtr/vistara-viewer/releases/latest)
+
 
 - ⚡ Fast and lightweight
 - 🖱 Wheel zoom with anchor under mouse
