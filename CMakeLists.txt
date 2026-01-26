@@ -18,3 +18,7 @@ qt_add_executable(Vistara
 
 
 target_link_libraries(Vistara PRIVATE Qt6::Widgets)
+
+find_package(Qt6 REQUIRED COMPONENTS Widgets Network)
+
+target_link_libraries(Vistara PRIVATE Qt6::Widgets Qt6::Network)
